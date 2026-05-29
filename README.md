@@ -98,7 +98,7 @@ C:\Users\Aghiot\readme.md
     <img 
         align="left"
         alt="GitHub Stats" 
-        width="50%" 
+        width="245" 
         src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tbarrosodev&theme=tokyonight" 
     />
 </div>
